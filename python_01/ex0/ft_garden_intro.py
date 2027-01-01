@@ -8,7 +8,7 @@ def main():
     print(f"Plant : {name}")
     print(f"Height : {height}")
     print(f"Age : {age}")
-    print("===    End of program    ===")
+    print("====== End of program ======")
 
 
 if __name__ == "__main__":
